@@ -1,4 +1,4 @@
-import {parse} from "@tinyhttp/content-disposition";
+import {parse} from "content-disposition";
 
 export function parseContentDisposition(header?: string | null): string | undefined {
     if (!header) {
