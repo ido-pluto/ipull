@@ -19,7 +19,7 @@ describe("Browser Fetch API", () => {
         await downloader.download();
         const hash = hashBuffer(downloader.writeStream.result);
         context.expect(hash)
-            .toMatchInlineSnapshot("\"9ae3ff19ee04fc02e9c60ce34e42858d16b46eeb88634d2035693c1ae9dbcbc9\"");
+            .toMatchInlineSnapshot("\"9e512f1f1cadb3a5e37a10aa2d5e632f93aaf9f37165803e2ed981009970a3d7\"");
     });
 
     test.concurrent("Download file browser", async (context) => {
@@ -55,7 +55,7 @@ describe("Browser Fetch API", () => {
         context.expect(lastWrite)
             .toBe(downloader.file.totalSize);
         context.expect(hashBuffer(bigBuffer))
-            .toMatchInlineSnapshot("\"9ae3ff19ee04fc02e9c60ce34e42858d16b46eeb88634d2035693c1ae9dbcbc9\"");
+            .toMatchInlineSnapshot("\"9e512f1f1cadb3a5e37a10aa2d5e632f93aaf9f37165803e2ed981009970a3d7\"");
     }, {repeats: 4, concurrent: true});
 }, {timeout: 1000 * 60 * 3});
 
@@ -66,7 +66,7 @@ describe("Browser Fetch memory", () => {
         const buffer = Buffer.from(await fs.readFile(response));
         const hash = hashBuffer(buffer);
         context.expect(hash)
-            .toMatchInlineSnapshot("\"9ae3ff19ee04fc02e9c60ce34e42858d16b46eeb88634d2035693c1ae9dbcbc9\"");
+            .toMatchInlineSnapshot("\"9e512f1f1cadb3a5e37a10aa2d5e632f93aaf9f37165803e2ed981009970a3d7\"");
     });
 
     test.sequential("Download file browser - memory (xhr)", async (context) => {

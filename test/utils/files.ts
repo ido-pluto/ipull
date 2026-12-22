@@ -1,1 +1,1 @@
-export const BIG_FILE = "https://upload.wikimedia.org/wikipedia/commons/9/9e/1_dubrovnik_pano_-_edit1.jpg"; // 40mb
+export const BIG_FILE = "https://nodejs.org/dist/v20.0.0/node-v20.0.0-linux-x64.tar.xz"; // 25mb
